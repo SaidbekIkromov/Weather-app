@@ -2,6 +2,8 @@
 
 A modern, responsive weather dashboard built with React, Vite and Tailwind CSS featuring glassmorphism design.
 
+**Live Demo:** https://weather-app-self-ten-87.vercel.app/
+
 ## Features
 
 - 🎨 **Glassmorphism Design** - Beautiful frosted glass effect with gradient background
